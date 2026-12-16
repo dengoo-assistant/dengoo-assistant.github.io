@@ -1,0 +1,521 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script>
+/* الثيم قبل الرسم — مفيش فلاش.
+   THEME_LOCKED = المفتاح مقفول (مخفي) لحد ما مراجعة الدارك تخلص سكشن بسكشن. */
+window.BATRINA_THEME_LOCKED = false;
+(function(){try{
+if(window.BATRINA_THEME_LOCKED){document.documentElement.setAttribute('data-theme','light');return;}
+var t=localStorage.getItem('batrina-theme');
+if(t!=='dark'&&t!=='light'){t=window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}
+document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
+</script>
+<!-- ===== الأساسيات ===== -->
+<title>Batrina | Your online store, in your brand — no code</title>
+<meta name="description" content="A complete store on your own link under /s/, in your name and colour from four ready identities, with your products, categories and orders in one dashboard. No code, and cash on delivery.">
+<meta name="keywords" content="online store platform, create an online store, Arabic e-commerce, e-commerce platform in Egypt, Batrina, branded online store, cash on delivery, store on your own link, store dashboard, e-commerce pricing, open an online store">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="Batrina">
+<meta name="theme-color" content="#0B5D57" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#062B29" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://batrina-landing.vercel.app/en/">
+
+<!-- ===== اللغة ===== -->
+<link rel="alternate" hreflang="en" href="https://batrina-landing.vercel.app/en/">
+<link rel="alternate" hreflang="ar-EG" href="https://batrina-landing.vercel.app/">
+<link rel="alternate" hreflang="ar" href="https://batrina-landing.vercel.app/">
+<link rel="alternate" hreflang="en" href="https://batrina-landing.vercel.app/en/">
+<link rel="alternate" hreflang="x-default" href="https://batrina-landing.vercel.app/">
+
+<!-- ===== Open Graph ===== -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Batrina">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://batrina-landing.vercel.app/en/">
+<meta property="og:title" content="Batrina | Your online store, in your brand">
+<meta property="og:description" content="A complete store on your own link, in your brand and colours, with one dashboard for products, categories and orders. No code, and a 7-day trial.">
+<meta property="og:image" content="https://batrina-landing.vercel.app/assets/img/og-1200x630.jpg">
+<meta property="og:image:secure_url" content="https://batrina-landing.vercel.app/assets/img/og-1200x630.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Batrina: your store in your brand, in minutes — an Arabic-first e-commerce platform">
+<meta property="og:locale:alternate" content="ar_EG">
+
+<!-- ===== Twitter / X ===== -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Batrina | Your online store, in your brand">
+<meta name="twitter:description" content="A complete store on your own link, in your brand and colours, with one dashboard for products, categories and orders. No code, and a 7-day trial.">
+<meta name="twitter:image" content="https://batrina-landing.vercel.app/assets/img/og-1200x630.jpg">
+<meta name="twitter:image:alt" content="Batrina: your store in your brand, in minutes — an Arabic-first e-commerce platform">
+
+<!-- ===== JSON-LD ===== -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://batrina-landing.vercel.app/#organization",
+      "name": "Batrina",
+      "alternateName": "Batrina",
+      "url": "https://batrina-landing.vercel.app/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://batrina-landing.vercel.app/assets/img/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "image": "https://batrina-landing.vercel.app/assets/img/og-1200x630.jpg",
+      "description": "Batrina is an Arabic-first e-commerce platform: every merchant opens a complete store on their own link, in their brand and colours, and runs products, categories and orders from one dashboard.",
+      "slogan": "Your store, in your brand, in minutes",
+      "knowsLanguage": "ar",
+      "areaServed": {
+        "@type": "Country",
+        "name": "Egypt"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://batrina-landing.vercel.app/#website",
+      "url": "https://batrina-landing.vercel.app/",
+      "name": "Batrina",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://batrina-landing.vercel.app/#organization"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://batrina-landing.vercel.app/#product",
+      "name": "Batrina | Online store platform",
+      "description": "An Arabic-first e-commerce platform that gives every merchant a complete store on their own link, in their brand and colours, with one dashboard for products, categories and orders, a product page and cart, and a platform console that runs every store from one account.",
+      "image": [
+        "https://batrina-landing.vercel.app/assets/img/og-1200x630.jpg",
+        "https://batrina-landing.vercel.app/assets/img/store-hero.webp"
+      ],
+      "brand": {
+        "@id": "https://batrina-landing.vercel.app/#organization"
+      },
+      "category": "E-commerce platform",
+      "inLanguage": "en",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Starter plan",
+          "description": "One store that sells and takes orders: 200 products, 2 team accounts, 500 MB of image storage, sizes and colours, stock tracking, and cash on delivery.",
+          "price": "1499",
+          "priceCurrency": "EGP",
+          "availability": "https://schema.org/InStock",
+          "url": "https://batrina-production.up.railway.app",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "1499",
+            "priceCurrency": "EGP",
+            "unitCode": "MON",
+            "unitText": "month"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "Growth plan",
+          "description": "Zone delivery, branch pickup and a menu: 2,000 products, 6 team accounts, 2,000 MB of image storage, sizes and colours, stock tracking, and cash on delivery.",
+          "price": "2999",
+          "priceCurrency": "EGP",
+          "availability": "https://schema.org/InStock",
+          "url": "https://batrina-production.up.railway.app",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "2999",
+            "priceCurrency": "EGP",
+            "unitCode": "MON",
+            "unitText": "month"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "Pro plan",
+          "description": "Everything included, plus warranty, expiry and reviews: 20,000 products, 20 team accounts, 10,000 MB of image storage, sizes and colours, stock tracking, and cash on delivery.",
+          "price": "4999",
+          "priceCurrency": "EGP",
+          "availability": "https://schema.org/InStock",
+          "url": "https://batrina-production.up.railway.app",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "4999",
+            "priceCurrency": "EGP",
+            "unitCode": "MON",
+            "unitText": "month"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="icon" href="/assets/img/favicon.ico" sizes="any">
+<link rel="icon" href="/assets/img/icon-16.png" sizes="16x16" type="image/png">
+<link rel="icon" href="/assets/img/icon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="/assets/img/icon-48.png" sizes="48x48" type="image/png">
+<link rel="icon" href="/assets/img/icon-96.png" sizes="96x96" type="image/png">
+<link rel="icon" href="/assets/img/icon-512.png" sizes="512x512" type="image/png">
+<link rel="apple-touch-icon" href="/assets/img/icon-180.png" sizes="180x180">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/assets/fonts/alexandria-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/ibm-plex-sans-arabic-700-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/ibm-plex-sans-arabic-400-arabic.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/inter-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" type="image/avif" media="(max-width:760px)" imagesrcset="/assets/img/r/store-hero-mobile-390.avif 390w" imagesizes="92vw" fetchpriority="high"><link rel="preload" as="image" type="image/avif" media="(min-width:761px)" imagesrcset="/assets/img/r/store-hero-800.avif 800w, /assets/img/r/store-hero-1200.avif 1200w, /assets/img/r/store-hero-1440.avif 1440w" imagesizes="(max-width:1100px) 92vw, 1040px" fetchpriority="high"><link rel="stylesheet" href="/assets/css/fonts.css?v=20261216m">
+<link rel="stylesheet" href="/assets/css/site.css?v=20261216m">
+<link rel="stylesheet" href="/assets/css/batrina-motion.css?v=20261216m">
+</head>
+<body class="is-loading">
+<a class="skip" href="#hero">Skip to content</a>
+
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader__in">
+    <span class="loader__plate"><img src="/assets/img/mark-colour-256.webp" srcset="/assets/img/mark-colour-128.webp 128w, /assets/img/mark-colour-256.webp 256w, /assets/img/mark-colour-384.webp 384w" sizes="96px" alt="" width="256" height="312"></span>
+  </div>
+  <div class="loader__bar"><i></i></div>
+</div>
+
+<header class="nav" id="nav">
+  <div class="nav__in">
+    <a class="nav__logo" href="#top" aria-label="Batrina">
+      <span class="mk3d">
+        <span class="mk-face mk-face--lockup">
+          <img class="mk-w" src="/assets/img/lockup-cream-noB-480.webp" srcset="/assets/img/lockup-cream-noB-320.webp 320w, /assets/img/lockup-cream-noB-480.webp 480w" sizes="160px" alt="" width="480" height="198">
+          <img class="mk-c" src="/assets/img/lockup-colour-noB-480.webp" srcset="/assets/img/lockup-colour-noB-320.webp 320w, /assets/img/lockup-colour-noB-480.webp 480w, /assets/img/lockup-colour-noB-622.webp 622w" sizes="160px" alt="" aria-hidden="true" width="480" height="198">
+        </span>
+        <span class="mk-face mk-face--mark" aria-hidden="true">
+          <img class="mk-mw" src="/assets/img/mk-cream-256.webp" srcset="/assets/img/mk-cream-128.webp 128w, /assets/img/mk-cream-256.webp 256w" sizes="88px" alt="" width="256" height="314">
+          <img class="mk-mc" src="/assets/img/mk-colour-256.webp" srcset="/assets/img/mk-colour-128.webp 128w, /assets/img/mk-colour-256.webp 256w, /assets/img/mk-colour-384.webp 384w" sizes="88px" alt="" width="2108" height="2573">
+        </span>
+      </span>
+    </a>
+    <nav class="nav__links" id="navlinks" aria-label="Main navigation">
+      <a href="#platform">Platform</a>
+      <a href="#features">Features</a>
+      <a href="#work">Work</a>
+      <a href="#plans">Pricing</a>
+      <a href="#faq">FAQ</a>
+      <div class="nav__sheet-cta">
+        <a class="btn btn--solid" href="https://batrina-production.up.railway.app/signup" target="_blank" rel="noopener">Start your store<span class="sr-only"> (opens in a new tab)</span></a>
+        <a class="btn btn--ghost" href="https://batrina-production.up.railway.app/s/batrina" target="_blank" rel="noopener">Live demo store<span class="sr-only"> (opens in a new tab)</span></a>
+      </div>
+    </nav>
+    <div class="nav__cta">
+      <a class="btn btn--ghost" href="https://batrina-production.up.railway.app/s/batrina" target="_blank" rel="noopener">Live demo store<span class="sr-only"> (opens in a new tab)</span></a>
+      <a class="btn btn--solid" href="https://batrina-production.up.railway.app/signup" target="_blank" rel="noopener">Start your store
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m0 0 6-6m-6 6 6 6"/></svg>
+      <span class="sr-only"> (opens in a new tab)</span></a>
+    </div>
+    <a class="langsw" id="langsw" href="../" hreflang="ar" lang="ar" aria-label="العربية — تبديل اللغة">AR</a>
+    <button class="themebtn" id="themebtn" type="button" aria-label="Dark mode" aria-pressed="false">
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.4 5.4l1.6 1.6M17 17l1.6 1.6M18.6 5.4L17 7M7 17l-1.6 1.6"/></svg>
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.4 14.6A8.6 8.6 0 0 1 9.4 3.6a8.6 8.6 0 1 0 11 11Z"/></svg>
+    </button>
+    <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navlinks"><span class="burger__box" aria-hidden="true"><i></i><i></i><i></i></span></button>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" id="hero" aria-label="Introduction">
+    <div class="hero__grain" aria-hidden="true"></div>
+    <div class="hero__glow" aria-hidden="true"></div>
+    <div class="hero__mark" aria-hidden="true"><img src="/assets/img/lockup-cream-622.webp" srcset="/assets/img/lockup-cream-480.webp 480w, /assets/img/lockup-cream-622.webp 622w" sizes="min(52vw,660px)" alt="" width="622" height="256" loading="lazy" decoding="async"></div>
+    <svg class="ribbons" viewBox="0 0 1440 1000" preserveAspectRatio="none" aria-hidden="true">
+      <path class="ribbon r1" pathLength="1" d="M-80,150 C 300,40 520,300 760,290 C 1010,278 1180,110 1520,190"/>
+      <path class="ribbon r2" pathLength="1" d="M-80,880 C 320,960 540,700 790,720 C 1040,740 1200,930 1520,860"/>
+      <path class="ribbon r3" pathLength="1" d="M-80,520 C 380,440 620,600 880,540 C 1140,480 1300,540 1520,500"/>
+    </svg>
+    <div class="hero__pin">
+  <div class="wrap hero__in">
+      <div class="hero__copy">
+        <span class="chip chip--dark">E-commerce platform · Arabic-first</span>
+        <h1 class="hero__h1">
+          <span class="l"><span>Your store, your brand,</span></span>
+          <span class="l"><span>in <em>minutes</em><i class="dot" aria-hidden="true"></i></span></span>
+        </h1>
+        <p class="hero__p">Batrina gives you a complete store on your own link under /s/, in your name and colour from four ready identities, with products, categories and orders run from one dashboard. No code to write, and cash on delivery.</p>
+        <div class="hero__act">
+          <a class="btn btn--amber btn--lg" href="https://batrina-production.up.railway.app/signup" target="_blank" rel="noopener">Start your store
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m0 0 6-6m-6 6 6 6"/></svg>
+          <span class="sr-only"> (opens in a new tab)</span></a>
+          <a class="btn btn--glass btn--lg" href="https://batrina-production.up.railway.app/s/batrina/dashboard/login" target="_blank" rel="noopener">See the dashboard<span class="sr-only"> (opens in a new tab)</span></a>
+        </div>
+      </div>
+
+      <div class="hero__stage" id="stage">
+      <div class="hero__switcher">
+        <div class="brands" role="tablist" aria-label="Switch brand"><span class="brands__ind" aria-hidden="true"></span>
+          <button class="brand is-on" role="tab" aria-selected="true" data-brand="batrina" data-name="باترينا" data-url="batrina.app/s/batrina" style="--b:#0F766E"><i></i>Batrina</button>
+          <button class="brand" role="tab" aria-selected="false" data-brand="dtwo" data-name="DTWO" data-url="dtwo-store.vercel.app" style="--b:#1C1917"><i></i>DTWO</button>
+          <button class="brand" role="tab" aria-selected="false" data-brand="munayyar" data-name="المُنَيّر" data-url="almuneer2.surge.sh" style="--b:#123E6B"><i></i>Al-Muneer</button>
+          <button class="brand" role="tab" aria-selected="false" data-brand="hadouta" data-name="حدوتة" data-url="hadouta-muneer.surge.sh" style="--b:#8C1D3F"><i></i>Hadouta</button>
+        </div>
+        <p class="brands__note">One platform, four different stores — each with its own brand, link and products.</p>
+      </div>
+      <div class="hero__frame"><div class="hero__bmark"><img src="/assets/img/mark-cream-768.webp" srcset="/assets/img/mark-cream-384.webp 384w, /assets/img/mark-cream-768.webp 768w" sizes="440px" alt="" width="768" height="941" decoding="async"></div>
+        <div class="device" id="device" style="--b:#0F766E">
+          <div class="device__bar"><i></i><i></i><i></i><span class="device__url" id="devUrl">batrina.app/s/batrina</span></div>
+          <div class="device__screen">
+            <picture><source media="(max-width:760px)" type="image/avif" srcset="/assets/img/r/store-hero-mobile-390.avif 390w" sizes="92vw"><source media="(max-width:760px)" type="image/webp" srcset="/assets/img/r/store-hero-mobile-390.webp 390w" sizes="92vw"><source type="image/avif" srcset="/assets/img/r/store-hero-480.avif 480w, /assets/img/r/store-hero-800.avif 800w, /assets/img/r/store-hero-1200.avif 1200w, /assets/img/r/store-hero-1440.avif 1440w" sizes="(max-width:1100px) 92vw, 1040px"><source type="image/webp" srcset="/assets/img/r/store-hero-480.webp 480w, /assets/img/r/store-hero-800.webp 800w, /assets/img/r/store-hero-1200.webp 1200w, /assets/img/r/store-hero-1440.webp 1440w" sizes="(max-width:1100px) 92vw, 1040px"><img class="device__shot is-on" data-shot="batrina" src="/assets/img/store-hero.webp" alt="A product page in the demo store on Batrina" width="1440" height="900" fetchpriority="high" decoding="async"></picture>
+            <picture><source type="image/avif" srcset="/assets/img/r/work-dtwo-480.avif 480w, /assets/img/r/work-dtwo-800.avif 800w, /assets/img/r/work-dtwo-1200.avif 1200w" sizes="(max-width:760px) 92vw, 1000px"><source type="image/webp" srcset="/assets/img/r/work-dtwo-480.webp 480w, /assets/img/r/work-dtwo-800.webp 800w, /assets/img/r/work-dtwo-1200.webp 1200w" sizes="(max-width:760px) 92vw, 1000px"><img class="device__shot" data-shot="dtwo" src="/assets/img/work-dtwo.webp" alt="DTWO store" width="1400" height="875" loading="lazy"></picture>
+            <picture><source type="image/avif" srcset="/assets/img/r/work-munayyar-480.avif 480w, /assets/img/r/work-munayyar-800.avif 800w, /assets/img/r/work-munayyar-1200.avif 1200w" sizes="(max-width:760px) 92vw, 1000px"><source type="image/webp" srcset="/assets/img/r/work-munayyar-480.webp 480w, /assets/img/r/work-munayyar-800.webp 800w, /assets/img/r/work-munayyar-1200.webp 1200w" sizes="(max-width:760px) 92vw, 1000px"><img class="device__shot" data-shot="munayyar" src="/assets/img/work-munayyar.webp" alt="Al-Muneer store" width="1400" height="875" loading="lazy"></picture>
+            <picture><source type="image/avif" srcset="/assets/img/r/work-hadouta-480.avif 480w, /assets/img/r/work-hadouta-800.avif 800w, /assets/img/r/work-hadouta-1200.avif 1200w, /assets/img/r/work-hadouta-1400.avif 1400w" sizes="(max-width:760px) 92vw, 1000px"><source type="image/webp" srcset="/assets/img/r/work-hadouta-480.webp 480w, /assets/img/r/work-hadouta-800.webp 800w, /assets/img/r/work-hadouta-1200.webp 1200w, /assets/img/r/work-hadouta-1400.webp 1400w" sizes="(max-width:760px) 92vw, 1000px"><img class="device__shot" data-shot="hadouta" src="/assets/img/work-hadouta.webp" alt="Hadouta store" width="1400" height="875" loading="lazy"></picture>
+          </div>
+          <div class="device__tag"><i></i><b id="devName">Batrina</b><span>· same platform, different brand</span></div>
+        </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  </section>
+
+  <div class="strip">
+    <div class="strip__track" id="stripTrack">
+      <div class="strip__grp">
+        <span>Our work</span><b>DTWO</b><i></i><b>Al-Muneer</b><i></i><b>Hadouta</b><i></i>
+      </div>
+      <div class="strip__grp" aria-hidden="true">
+        <span>Our work</span><b>DTWO</b><i></i><b>Al-Muneer</b><i></i><b>Hadouta</b><i></i>
+      </div>
+    </div>
+  </div>
+
+  <section class="film" id="platform" aria-labelledby="film-h">
+    <div class="wrap film__grid">
+      <div class="film__visual">
+        <div class="film__sticky">
+          <div class="film__stage shatter" id="shatter">
+            <div class="shatter__mark"><img src="/assets/img/logo-mark-cream-512.webp" srcset="/assets/img/logo-mark-cream-256.webp 256w, /assets/img/logo-mark-cream-512.webp 512w" sizes="190px" alt="Batrina" width="512" height="627" loading="lazy"></div>
+            <div class="shatter__grid" id="shatterGrid"><a class="tile" href="https://dtwo-store.vercel.app" target="_blank" rel="noopener" style="--b:#1C1917"><span class="tile__bar"></span><picture><source type="image/avif" srcset="/assets/img/r/work-dtwo-480.avif 480w, /assets/img/r/work-dtwo-800.avif 800w, /assets/img/r/work-dtwo-1200.avif 1200w" sizes="(max-width:760px) 92vw, 1000px"><source type="image/webp" srcset="/assets/img/r/work-dtwo-480.webp 480w, /assets/img/r/work-dtwo-800.webp 800w, /assets/img/r/work-dtwo-1200.webp 1200w" sizes="(max-width:760px) 92vw, 1000px"><img src="/assets/img/work-dtwo.webp" alt="" loading="lazy"></picture><b>DTWO</b></a><a class="tile" href="https://batrina-production.up.railway.app/s/batrina" target="_blank" rel="noopener" style="--b:#0F766E"><span class="tile__bar"></span><img src="/assets/img/store-hero.webp" alt="" loading="lazy"><b>Batrina</b></a><a class="tile" href="https://hadouta-muneer.surge.sh" target="_blank" rel="noopener" style="--b:#8C1D3F"><span class="tile__bar"></span><picture><source type="image/avif" srcset="/assets/img/r/work-hadouta-480.avif 480w, /assets/img/r/work-hadouta-800.avif 800w, /assets/img/r/work-hadouta-1200.avif 1200w, /assets/img/r/work-hadouta-1400.avif 1400w" sizes="(max-width:760px) 92vw, 1000px"><source type="image/webp" srcset="/assets/img/r/work-hadouta-480.webp 480w, /assets/img/r/work-hadouta-800.webp 800w, /assets/img/r/work-hadouta-1200.webp 1200w, /assets/img/r/work-hadouta-1400.webp 1400w" sizes="(max-width:760px) 92vw, 1000px"><img src="/assets/img/work-hadouta.webp" alt="" loading="lazy"></picture><b>Hadouta</b></a><a class="tile" href="https://almuneer2.surge.sh" target="_blank" rel="noopener" style="--b:#123E6B"><span class="tile__bar"></span><picture><source type="image/avif" srcset="/assets/img/r/work-munayyar-480.avif 480w, /assets/img/r/work-munayyar-800.avif 800w, /assets/img/r/work-munayyar-1200.avif 1200w" sizes="(max-width:760px) 92vw, 1000px"><source type="image/webp" srcset="/assets/img/r/work-munayyar-480.webp 480w, /assets/img/r/work-munayyar-800.webp 800w, /assets/img/r/work-munayyar-1200.webp 1200w" sizes="(max-width:760px) 92vw, 1000px"><img src="/assets/img/work-munayyar.webp" alt="" loading="lazy"></picture><b>Al-Muneer</b></a><a class="tile" href="https://almuneer2.surge.sh" target="_blank" rel="noopener" style="--b:#123E6B"><span class="tile__bar"></span><picture><source type="image/avif" srcset="/assets/img/r/work-munayyar-480.avif 480w, /assets/img/r/work-munayyar-800.avif 800w, /assets/img/r/work-munayyar-1200.avif 1200w" sizes="(max-width:760px) 92vw, 1000px"><source type="image/webp" srcset="/assets/img/r/work-munayyar-480.webp 480w, /assets/img/r/work-munayyar-800.webp 800w, /assets/img/r/work-munayyar-1200.webp 1200w" sizes="(max-width:760px) 92vw, 1000px"><img src="/assets/img/work-munayyar.webp" alt="" loading="lazy"></picture><b>Al-Muneer</b></a><a class="tile" href="https://dtwo-store.vercel.app" target="_blank" rel="noopener" style="--b:#1C1917"><span class="tile__bar"></span><picture><source type="image/avif" srcset="/assets/img/r/work-dtwo-480.avif 480w, /assets/img/r/work-dtwo-800.avif 800w, /assets/img/r/work-dtwo-1200.avif 1200w" sizes="(max-width:760px) 92vw, 1000px"><source type="image/webp" srcset="/assets/img/r/work-dtwo-480.webp 480w, /assets/img/r/work-dtwo-800.webp 800w, /assets/img/r/work-dtwo-1200.webp 1200w" sizes="(max-width:760px) 92vw, 1000px"><img src="/assets/img/work-dtwo.webp" alt="" loading="lazy"></picture><b>DTWO</b></a><a class="tile" href="https://hadouta-muneer.surge.sh" target="_blank" rel="noopener" style="--b:#8C1D3F"><span class="tile__bar"></span><picture><source type="image/avif" srcset="/assets/img/r/work-hadouta-480.avif 480w, /assets/img/r/work-hadouta-800.avif 800w, /assets/img/r/work-hadouta-1200.avif 1200w, /assets/img/r/work-hadouta-1400.avif 1400w" sizes="(max-width:760px) 92vw, 1000px"><source type="image/webp" srcset="/assets/img/r/work-hadouta-480.webp 480w, /assets/img/r/work-hadouta-800.webp 800w, /assets/img/r/work-hadouta-1200.webp 1200w, /assets/img/r/work-hadouta-1400.webp 1400w" sizes="(max-width:760px) 92vw, 1000px"><img src="/assets/img/work-hadouta.webp" alt="" loading="lazy"></picture><b>Hadouta</b></a><a class="tile" href="https://batrina-production.up.railway.app/s/batrina" target="_blank" rel="noopener" style="--b:#0F766E"><span class="tile__bar"></span><img src="/assets/img/store-hero.webp" alt="" loading="lazy"><b>Batrina</b></a><a class="tile" href="https://hadouta-muneer.surge.sh" target="_blank" rel="noopener" style="--b:#8C1D3F"><span class="tile__bar"></span><picture><source type="image/avif" srcset="/assets/img/r/work-hadouta-480.avif 480w, /assets/img/r/work-hadouta-800.avif 800w, /assets/img/r/work-hadouta-1200.avif 1200w, /assets/img/r/work-hadouta-1400.avif 1400w" sizes="(max-width:760px) 92vw, 1000px"><source type="image/webp" srcset="/assets/img/r/work-hadouta-480.webp 480w, /assets/img/r/work-hadouta-800.webp 800w, /assets/img/r/work-hadouta-1200.webp 1200w, /assets/img/r/work-hadouta-1400.webp 1400w" sizes="(max-width:760px) 92vw, 1000px"><img src="/assets/img/work-hadouta.webp" alt="" loading="lazy"></picture><b>Hadouta</b></a><a class="tile" href="https://dtwo-store.vercel.app" target="_blank" rel="noopener" style="--b:#1C1917"><span class="tile__bar"></span><picture><source type="image/avif" srcset="/assets/img/r/work-dtwo-480.avif 480w, /assets/img/r/work-dtwo-800.avif 800w, /assets/img/r/work-dtwo-1200.avif 1200w" sizes="(max-width:760px) 92vw, 1000px"><source type="image/webp" srcset="/assets/img/r/work-dtwo-480.webp 480w, /assets/img/r/work-dtwo-800.webp 800w, /assets/img/r/work-dtwo-1200.webp 1200w" sizes="(max-width:760px) 92vw, 1000px"><img src="/assets/img/work-dtwo.webp" alt="" loading="lazy"></picture><b>DTWO</b></a><a class="tile" href="https://almuneer2.surge.sh" target="_blank" rel="noopener" style="--b:#123E6B"><span class="tile__bar"></span><picture><source type="image/avif" srcset="/assets/img/r/work-munayyar-480.avif 480w, /assets/img/r/work-munayyar-800.avif 800w, /assets/img/r/work-munayyar-1200.avif 1200w" sizes="(max-width:760px) 92vw, 1000px"><source type="image/webp" srcset="/assets/img/r/work-munayyar-480.webp 480w, /assets/img/r/work-munayyar-800.webp 800w, /assets/img/r/work-munayyar-1200.webp 1200w" sizes="(max-width:760px) 92vw, 1000px"><img src="/assets/img/work-munayyar.webp" alt="" loading="lazy"></picture><b>Al-Muneer</b></a><a class="tile" href="https://batrina-production.up.railway.app/s/batrina" target="_blank" rel="noopener" style="--b:#0F766E"><span class="tile__bar"></span><img src="/assets/img/store-hero.webp" alt="" loading="lazy"><b>Batrina</b></a></div>
+          </div>
+        </div>
+      </div>
+      <div class="film__copy">
+        <p class="eyebrow">Platform</p>
+        <h2 class="h2" id="film-h">One platform. <br>Unlimited stores.</h2>
+        <ol class="steps">
+          <li class="step" data-step="1">
+            <span class="step__n">01</span>
+            <h3>One brand behind everything</h3>
+            <p>Batrina is the foundation: one identity, palette and visual language that works with any store without ever fighting it.</p>
+          </li>
+          <li class="step" data-step="2">
+            <span class="step__n">02</span>
+            <h3>Every merchant has a space</h3>
+            <p>Each store gets its own link <code>/s/your-name</code>, in its owner's brand and colours — fully separate from every other store.</p>
+          </li>
+          <li class="step" data-step="3">
+            <span class="step__n">03</span>
+            <h3>One dashboard runs it all</h3>
+            <p>From one account: stores, products, categories and orders. That's what makes it a platform, not a store.</p>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="features" id="features" aria-labelledby="features-h">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">Features</p>
+        <h2 class="h2" id="features-h">What you actually need,<br>from day one.</h2>
+        <p class="sub">Not a list on paper — these are the things running in the demo store right now.</p>
+      </div>
+      <div class="fgrid">
+        <article class="f">
+          <span class="f__ico"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M4 7h16M4 12h10M4 17h7"/></svg></span>
+          <h3>A private link for every store</h3>
+          <p>Your store lives in its own space <code>/s/your-name</code>, with no overlap with any other store on the platform.</p>
+        </article>
+        <article class="f">
+          <span class="f__ico"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16"/></svg></span>
+          <h3>Store identity</h3>
+          <p>Four ready identities — Atelier, Souq, Boutique, Kiosk — pick one and change the colour; the name and colour show on every page.</p>
+        </article>
+        <article class="f">
+          <span class="f__ico"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg></span>
+          <h3>Categories and products</h3>
+          <p>Organise products into categories, and each category gets its own page you can send to customers.</p>
+        </article>
+        <article class="f">
+          <span class="f__ico"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M5 8h14l-1 11H6L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg></span>
+          <h3>Product page and cart</h3>
+          <p>A product page with options and a ready cart — a full buying experience with nothing to code.</p>
+        </article>
+        <article class="f">
+          <span class="f__ico"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="15" rx="2"/><path d="M3.5 9.5h17M9 9.5v10"/></svg></span>
+          <h3>Store dashboard</h3>
+          <p>From one place: add products, set up categories and follow the orders coming into your store.</p>
+        </article>
+        <article class="f f--accent">
+          <span class="f__ico"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M12 3v18M5 8.5 12 3l7 5.5"/><circle cx="12" cy="12" r="9"/></svg></span>
+          <h3>Platform dashboard</h3>
+          <p>All your stores from one account: see, manage and follow everything from above.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="how" aria-labelledby="how-h">
+    <div class="wrap">
+      <div class="head head--center">
+        <p class="eyebrow">How it works</p>
+        <h2 class="h2" id="how-h">Three steps and you're selling.</h2>
+      </div>
+      <ol class="hows">
+        <li><span class="hows__n">1</span><h3>We set up your store</h3><p>In your name and colour, from four ready identities, on your own link.</p></li>
+        <li><span class="hows__n">2</span><h3>Add your products</h3><p>Sizes, colours and stock from the store dashboard.</p></li>
+        <li><span class="hows__n">3</span><h3>Take orders</h3><p>Orders land in the dashboard the moment they arrive.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="show" id="work" aria-labelledby="work-h" data-mo="case">
+    <div class="wrap show__in">
+      <div class="show__side" data-mo="case-text">
+        <p class="eyebrow">Work</p>
+        <h2 class="h2" id="work-h">Real work,<br>live right now.</h2>
+        <p class="sub">Three projects we built and shipped — open them and buy from them today. Not a mock-up in a file.</p>
+      </div>
+      <div class="show__items">
+        <a class="show__item" href="https://dtwo-store.vercel.app" target="_blank" rel="noopener" data-mo="case-shot">
+          <img src="/assets/img/work-dtwo.webp" alt="" width="1440" height="4807" loading="lazy" decoding="async">
+          <span class="show__cap"><b>DTWO</b><span>Napkins, trays, mirrors and embroidered gifts from Damietta — shipping to every governorate</span></span>
+        </a>
+        <a class="show__item" href="https://almuneer2.surge.sh" target="_blank" rel="noopener" data-mo="case-shot">
+          <img src="/assets/img/work-munayyar.webp" alt="" width="1440" height="8776" loading="lazy" decoding="async">
+          <span class="show__cap"><b>Al-Muneer</b><span>A multi-brand store — every brand with its own section, identity and products</span></span>
+        </a>
+        <a class="show__item" href="https://hadouta-muneer.surge.sh" target="_blank" rel="noopener" data-mo="case-shot">
+          <img src="/assets/img/work-hadouta.webp" alt="" width="1440" height="4442" loading="lazy" decoding="async">
+          <span class="show__cap"><b>Hadouta</b><span>A full make-up brand — categories, cart and order tracking, in its own identity</span></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="demo" id="demo" aria-labelledby="demo-h">
+    <div class="wrap">
+      <div class="demo__grid">
+        <div class="demo__copy">
+          <p class="eyebrow">Try it yourself</p>
+          <h2 class="h2" id="demo-h">See the platform running,<br>before you decide.</h2>
+          <p class="sub">The demo store is open with no sign-in. Dashboards need an account — you create it yourself on the signup page.</p>
+          <a class="btn btn--solid btn--lg" href="https://batrina-production.up.railway.app/s/batrina" target="_blank" rel="noopener">Open the demo store
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m0 0 6-6m-6 6 6 6"/></svg>
+          <span class="sr-only"> (opens in a new tab)</span></a>
+        </div>
+        <div class="demo__links">
+          <a class="dlink" href="https://batrina-production.up.railway.app/s/batrina" target="_blank" rel="noopener">
+            <span class="dlink__t">Storefront</span><b>batrina / s</b><small>The storefront as your customer sees it</small>
+          <span class="sr-only"> (opens in a new tab)</span></a>
+          <a class="dlink" href="https://batrina-production.up.railway.app/s/batrina/c/tshirts" target="_blank" rel="noopener">
+            <span class="dlink__t">Category</span><b>batrina / c</b><small>A full category page with products</small>
+          <span class="sr-only"> (opens in a new tab)</span></a>
+          <a class="dlink" href="https://batrina-production.up.railway.app/s/batrina/dashboard/login" target="_blank" rel="noopener">
+            <span class="dlink__t">Store dashboard</span><b>dashboard</b><small>Run the store from one place</small>
+          <span class="sr-only"> (opens in a new tab)</span></a>
+          <a class="dlink" href="https://batrina-production.up.railway.app/master/login" target="_blank" rel="noopener">
+            <span class="dlink__t">Platform dashboard</span><b>master</b><small>Every store from one account</small>
+          <span class="sr-only"> (opens in a new tab)</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="plans" id="plans" aria-labelledby="plans-h">
+    <div class="wrap">
+      <div class="head head--center">
+        <p class="eyebrow">Pricing</p>
+        <h2 class="h2" id="plans-h">Pricing plans</h2>
+      </div>
+      <div id="plansHost" class="plans__host"><!-- تُبنى من CONTENT.plans في site.js --></div>
+    </div>
+  </section>
+
+  <section class="faq" id="faq" aria-labelledby="faq-h">
+    <div class="wrap">
+      <div class="head head--center">
+        <p class="eyebrow">Questions</p>
+        <h2 class="h2" id="faq-h">What people ask before subscribing</h2>
+      </div>
+      <div class="faq__list">
+        <details class="fq" open>
+          <summary>Do I need a developer or to know code?<i></i></summary>
+          <p>No. Products, categories, images, colours and orders all live in one dashboard — no code to write.</p>
+        </details>
+        <details class="fq">
+          <summary>Is the store in my name on my own link?<i></i></summary>
+          <p>Yes. Every store gets its own link, and its look and colours carry your brand, not Batrina's.</p>
+        </details>
+        <details class="fq">
+          <summary>Is there a trial before subscribing?<i></i></summary>
+          <p>There's a 7-day trial on the Starter plan, with no payment and no plan to choose. Billing is monthly after that.</p>
+        </details>
+        <details class="fq">
+          <summary>Can customers pay online?<i></i></summary>
+          <p>Right now it is cash on delivery only. There is no online card payment.</p>
+        </details>
+        <details class="fq">
+          <summary>Does the store get its own domain?<i></i></summary>
+          <p>The store address sits on the platform domain under /s/ — a separate link for every store, with no separate domain.</p>
+        </details>
+        <details class="fq">
+          <summary>Can I change plan later?<i></i></summary>
+          <p>You can start on any plan and move up as your products or team grow.</p>
+        </details>
+        <details class="fq">
+          <summary>Can I open a store myself?<i></i></summary>
+          <p>Yes. On the signup page you name your store, pick its identity and colour, and the store and dashboard are live from the first minute — no card, and nobody to call.</p>
+        </details>
+        <details class="fq">
+          <summary>Can I see the platform before deciding?<i></i></summary>
+          <p>There's a demo store open with no sign-in, and a dashboard with a demo account — both in the “Try it” section above.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta" aria-labelledby="cta-h">
+    <div class="wrap cta__in">
+      <h2 class="h2" id="cta-h">Your store, your brand,<br>on your own link.</h2>
+      <p>Open your store yourself from the signup page — or try the platform first and then decide.</p>
+      <a class="btn btn--amber btn--lg" href="https://batrina-production.up.railway.app/signup" target="_blank" rel="noopener">Start your store
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m0 0 6-6m-6 6 6 6"/></svg>
+      <span class="sr-only"> (opens in a new tab)</span></a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div class="foot__brand">
+      <img class="foot__logo" src="/assets/img/lockup-cream-622.webp" srcset="/assets/img/lockup-cream-320.webp 320w, /assets/img/lockup-cream-480.webp 480w, /assets/img/lockup-cream-622.webp 622w" sizes="220px" alt="Batrina — an e-commerce platform" width="622" height="256">
+      <p>An Arabic e-commerce platform.<br>Your store, your brand, in minutes.</p>
+    </div>
+    <nav class="foot__col" aria-label="Platform"><h2 class="foot__t">Platform</h2><ul><li><a href="#platform">What is Batrina</a></li><li><a href="#features">Features</a></li><li><a href="#plans">Pricing</a></li></ul></nav>
+    <nav class="foot__col" aria-label="Try it"><h2 class="foot__t">Try it</h2><ul><li><a href="https://batrina-production.up.railway.app/s/batrina" target="_blank" rel="noopener">Live demo store<span class="sr-only"> (opens in a new tab)</span></a></li><li><a href="https://batrina-production.up.railway.app/s/batrina/dashboard/login" target="_blank" rel="noopener">Store dashboard<span class="sr-only"> (opens in a new tab)</span></a></li><li><a href="https://batrina-production.up.railway.app/master/login" target="_blank" rel="noopener">Platform dashboard<span class="sr-only"> (opens in a new tab)</span></a></li></ul></nav>
+    <nav class="foot__col" aria-label="Our work"><h2 class="foot__t">Our work</h2><ul><li><a href="https://dtwo-store.vercel.app" target="_blank" rel="noopener">DTWO<span class="sr-only"> (opens in a new tab)</span></a></li><li><a href="https://almuneer2.surge.sh" target="_blank" rel="noopener">Al-Muneer<span class="sr-only"> (opens in a new tab)</span></a></li><li><a href="https://hadouta-muneer.surge.sh" target="_blank" rel="noopener">Hadouta<span class="sr-only"> (opens in a new tab)</span></a></li></ul></nav>
+  </div>
+  <div class="wrap foot__base">
+    <span>© 2026 Batrina</span>
+    <!-- CONTACT SLOT: ضيف هنا رابط واتساب أو إيميل حقيقي، وشيل hidden -->
+    <a class="foot__contact" data-contact hidden href="#"></a>
+    <span>Arabic-first · <span lang="en" dir="ltr">RTL</span></span>
+  </div>
+</footer>
+
+<script src="/assets/js/gsap.min.js?v=20261216m" defer></script>
+<script src="/assets/js/ScrollTrigger.min.js?v=20261216m" defer></script>
+<script src="/assets/js/batrina-motion.js?v=20261216m" defer></script>
+<script src="/assets/js/site.js?v=20261216m" defer></script>
+</body>
+</html>
