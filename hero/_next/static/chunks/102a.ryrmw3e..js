@@ -33,11 +33,15 @@ float fbm3(vec3 p){
 /* studio environment: dark floor, cool horizon, a warm key and a cyan strip */
 vec3 envColor(vec3 d){
   float up = clamp(d.y*0.5+0.5, 0.0, 1.0);
-  vec3 c = mix(vec3(0.10, 0.13, 0.18), vec3(0.03, 0.04, 0.06), smoothstep(0.4, 1.0, up));
-  float key = pow(max(dot(d, normalize(vec3(-0.35, 0.85, 0.4))), 0.0), 20.0);
-  float strip = pow(max(dot(d, normalize(vec3(0.9, 0.05, 0.3))), 0.0), 10.0);
-  c += vec3(0.97, 0.96, 0.93) * key * 2.6;
-  c += CYAN * strip * 0.9;
+  /* a dark room with one large softbox above and a cool strip at the side:
+     this is what the metal actually shows, so it is what makes it metal */
+  vec3 c = mix(vec3(0.16, 0.19, 0.24), vec3(0.02, 0.025, 0.04), smoothstep(0.45, 1.0, up));
+  float band = smoothstep(0.30, 0.0, abs(d.y - 0.05)) * 0.55;
+  c += vec3(0.75, 0.80, 0.90) * band * 1.4;
+  float box = pow(max(dot(d, normalize(vec3(-0.30, 0.90, 0.35))), 0.0), 6.0);
+  float strip = pow(max(dot(d, normalize(vec3(0.92, 0.06, 0.30))), 0.0), 8.0);
+  c += vec3(1.0, 0.99, 0.96) * box * 7.0;
+  c += CYAN * strip * 1.5;
   return c;
 }
 
@@ -62,7 +66,7 @@ float map(vec3 p){
   float d = max(sdD(vec2(rx, p.y)), abs(rz) - 0.24);
   d -= 0.02;
   float flow = fbm3(vec3(rx, p.y, rz) * 2.2);
-  d += (flow - 0.5) * 0.007;
+  d += (flow - 0.5) * 0.003;
   return d;
 }
 
@@ -153,16 +157,17 @@ void main(){
     float occ = ao(p, n);
     float sh = softShadow(p + n*0.02, keyDir);
 
-    vec3 base = mix(vec3(0.13, 0.145, 0.17), vec3(0.26, 0.29, 0.34), smoothstep(-0.45, 0.45, p.y));
-    col = base * (0.30 + 0.70*occ);
-    col += key * sh * vec3(0.95, 0.97, 1.0) * 1.25;
-    col += fill * occ * BLUE * 0.30;
+    /* metal: almost no diffuse, the reflection is the material */
+    vec3 tint = mix(vec3(0.80, 0.84, 0.90), vec3(0.97, 0.98, 1.0), smoothstep(-0.45, 0.45, p.y));
+    col = tint * (0.10 + 0.14*occ);
+    col += key * sh * vec3(0.9, 0.94, 1.0) * 0.16;
+    col += fill * occ * BLUE * 0.18;
 
     vec3 refl = reflect(rd, n);
-    col += envColor(refl) * (0.45 + 0.75*fres) * 1.6;
+    col = envColor(refl) * tint * (1.15 + 0.9*fres) + col * 0.6;
 
     vec3 h = normalize(keyDir - rd);
-    col += pow(max(dot(n, h), 0.0), 90.0) * vec3(1.0) * 2.2;
+    col += pow(max(dot(n, h), 0.0), 140.0) * vec3(1.0) * 2.6;
     col += pow(fres, 2.0) * mix(CYAN, vec3(1.0), 0.35) * 0.8;
   }
 
