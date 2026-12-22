@@ -1,2 +1,2 @@
 :HL["/hero/_next/static/chunks/14jrreurwllk..css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}},"staleTime":300,"buildId":"UvPGYZ7CMD9jmnqqaFuVO"}
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}},"staleTime":300,"buildId":"47a3RJVLvYKtSdCu545KB"}
