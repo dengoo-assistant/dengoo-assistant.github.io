@@ -1,2 +1,0 @@
-:HL["/hero/_next/static/chunks/0_.swux6~0ndm.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"v","param":null,"prefetchHints":0,"slots":{"children":{"name":"window","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}},"staleTime":300,"buildId":"8y2E5iuKTIKbAmFi6Mw4E"}
